@@ -1,9 +1,9 @@
 {
-  "id": "rose-goku-black",
-  "name": "Rosé Goku Black",
-  "version": "1.2",
+  "id": "ssgss-gogeta",
+  "name": "SSGSS Gogeta (Super)",
+  "version": "1.0",
   "author": "NockCS",
-  "description": "Turns Goku Black into his Super Saiyan Rose Form. Replaces the Party Hat skin",
-  "website": "https://github.com/nockcs/Rose-Goku-Black-Geki-Update-Host",
-  "updateUrl": "https://raw.githubusercontent.com/nockcs/Rose-Goku-Black-Geki-Update-Host/refs/heads/main/update.json"
+  "description": "A full replacement of Super Gogeta, with SSGSS Gogeta from Dragon Ball Super: Broly",
+  "website": "https://github.com/nockcs/SSGSS-Gogeta-Update-Host",
+  "updateUrl": "https://raw.githubusercontent.com/nockcs/SSGSS-Gogeta-Update-Host/refs/heads/main/update.json"
 }
