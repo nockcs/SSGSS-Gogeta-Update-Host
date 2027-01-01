@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "url": "https://github.com/nockcs/SSGSS-Gogeta-Update-Host/raw/refs/heads/main/ssgssgogeta.gekimod",
-  "sha256": "59F4E6F1477656877C8D4E351156F31CC258324D4EA2AE591F5B39CD10388F52",
-  "notes": "updateupdate"
+  "sha256": "DEEAD5F030AF518E9A6032302D6DF238AEE015559BA94D49B14E9527D82CF3A9",
+  "notes": "Added UI Icons for Gogeta Blue\nAdded UI Icons for Gogeta Blue's supported skins\nAdded Blue aura around the character, bundled with the mod, without the use of a seperate exe (groundbreaking stuff)\nFixed Halo appearing on Gogeta's Default on far LOD for Highest Quality\nTweaked Jacked Color to limit the colours blowing out"
 }
